@@ -7,12 +7,39 @@ put down: short runs, a combo that begs not to break, and a personal best
 that is always one minute away. Behind the rush, spaced reviews make sure
 every word you clear stays cleared.
 
-Everything stays on your Mac: no account, and Speedrun English connects
-to the internet only to check for updates.
+Meanings, hints and notes are in Vietnamese.
+
+Everything stays on your Mac: no account, and the app itself connects to
+the internet only to check for updates. Your words reach only the AI agent
+you choose to connect (see [Privacy](#privacy)).
 
 Needs macOS 27 or later on a Mac with Apple silicon.
 
 **[Download the latest version](https://github.com/aslandev2k/speedrun-english-home/releases/latest)**
+
+## What's inside
+
+- **Two games.** Letter Rise: spell each word from a grid of sixteen
+  letters, from its meaning or by ear. Hold the Line: an airship drops
+  supply crates carrying meanings, and you shoot each one down by typing
+  its English word.
+- **Runs.** Pick a game, a mode (Learn New, Review, Mixed, or Extra
+  practice), a difficulty and Hardcore, look the words over in Preview,
+  then play. Each run is scored by its longest combo, against your
+  personal best for that game and channel.
+- **Your own library.** An AI agent you connect builds your library on
+  your Mac. A 30-second typing test and a placement test then find the
+  level you start at.
+- **Dashboard and Decks.** Your level, today's goals and streak at a
+  glance, every deck in one table, and decks of your own.
+- **Wrong Words.** Every word you missed, the ones you keep missing on top.
+  Report a card that looks wrong and follow it in Reported.
+- **Inbox.** Add a word you meet in any app with ⌃⌥A or from the
+  right-click menu, and your agent can turn it into a card.
+- **Lessons.** Ask your agent for lessons (translate, writing, reading,
+  new knowledge, dictation) in the LESSONS tab. The app marks choices and
+  dictations the moment you submit; your agent marks typed answers and
+  writes notes on the dictation sentences you missed.
 
 ## Install
 
@@ -35,6 +62,17 @@ check a download, compare it with `SHA256SUMS.txt` in the release:
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
+## Permissions
+
+Speedrun English asks only when a feature needs it:
+
+- **Accessibility**, for the Inbox shortcut, so it can read the text you
+  selected in another app. Each new version may ask for it again, since
+  the app is signed anew with every version; the Inbox shows NEEDS
+  PERMISSION until it is given.
+- **Notifications**, so you know when a lesson or its feedback is ready
+  while the app is in the background.
+
 ## Updates
 
 Speedrun English checks for a new version once a day, the first time you
@@ -45,6 +83,18 @@ or settings.
 
 MENU > About (Command-I) shows the version you use, what is new in it, and
 Check for Updates.
+
+## Privacy
+
+Your words, decks, answers and history live in a folder on your Mac. The
+app sends none of it anywhere: it goes online only to check for updates.
+
+An AI agent you connect works through a small helper inside the app. The
+helper can read your library and suggest changes; nothing changes until
+the app has checked a suggestion and applied it. When your agent asks
+it to, the helper looks words up on English Wiktionary, one page at a
+time. What your agent does with what it reads is up to the agent you
+choose.
 
 ## This repository
 
