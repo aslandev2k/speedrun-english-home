@@ -19,7 +19,10 @@
   <a href="https://github.com/aslandev2k/speedrun-english-home/releases">What's new</a>
 </p>
 
-![Hold the Line being played: typing customer, weather, and deadline blows up crates marked with their Vietnamese meanings](assets/hold-the-line.gif)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hold-the-line-still.webp">
+  <img src="assets/hold-the-line.webp" alt="Hold the Line being played: typing customer, weather, and deadline blows up crates marked with their Vietnamese meanings">
+</picture>
 
 You see the meaning. You type the English word. You try not to break your
 combo. A run of 20 words lasts about one to three minutes, and each word
@@ -56,7 +59,10 @@ lands charges the enemy's weapon, and several fall at once.
 **Letter Rise.** Spell the word from a grid of sixteen letters before the
 time bank runs dry, from its meaning or by ear alone.
 
-![Letter Rise being played: discuss, attend, and invite are spelled from a grid of sixteen letters](assets/letter-rise.gif)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/letter-rise-still.webp">
+  <img src="assets/letter-rise.webp" alt="Letter Rise being played: discuss, attend, and invite are spelled from a grid of sixteen letters">
+</picture>
 
 Both have four difficulties, and a Hardcore option that ends the run when
 your lives run out.
