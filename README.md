@@ -26,7 +26,8 @@
 
 You see the meaning. You type the English word. You try not to break your
 combo. A run of 20 words lasts about one to three minutes, and each word
-comes back when you are about to forget it.
+comes back when you are about to forget it. When you want more than words,
+[ask for a lesson](#lessons-on-the-topic-you-ask-for) on the topic you need.
 
 **Before you download, you need:**
 
@@ -67,6 +68,36 @@ time bank runs dry, from its meaning or by ear alone.
 Both have four difficulties, and a Hardcore option that ends the run when
 your lives run out.
 
+## Lessons on the topic you ask for
+
+Tell the app what you need in English: ordering food, a job interview, the
+daily stand-up. Your AI agent writes the lesson at your level, then corrects
+what you wrote.
+
+![The New request form: translate and dictation are picked, the topic is ordering food in a restaurant, with 3 lessons of each kind and 15 minutes per lesson](assets/ask-for-a-lesson.webp)
+
+1. **You ask.** Pick one kind or several, type a topic, and choose 1 to 5
+   lessons of each kind, 10 to 60 minutes long.
+2. **Your agent writes.** It reads your level and earlier results, then
+   writes and reviews each lesson. You can start the first while it writes
+   the next.
+3. **You answer.** Open hints one at a time when you are stuck. What you
+   typed is kept if you leave.
+4. **Your agent corrects.** Each answer you wrote comes back as correct,
+   close, or wrong, with a better version and a note in Vietnamese.
+
+| Kind of lesson | What you do |
+| --- | --- |
+| Translate | Put Vietnamese sentences into English |
+| Writing | Write a short text from a brief |
+| Reading and quiz | Read a text or a dialogue, then answer questions |
+| New knowledge | Read about something new, such as a grammar point |
+| Dictation | Hear one sentence and type what you hear |
+
+![A translation lesson corrected: each sentence beside a better version, with a note in Vietnamese on the mistake](assets/lesson-feedback.webp)
+
+The app itself marks dictation and quizzes, the moment you submit.
+
 ## What else it does
 
 | | |
@@ -74,7 +105,6 @@ your lives run out.
 | ![Results: a new personal best of 24 in a row, with every mistake marked](assets/results.webp) | **See what you missed.** Results shows your record and every wrong word, letter by letter. Press R to play again, or M to practice only the misses. |
 | ![The typing drill with the word latency half typed](assets/drill.webp) | **Warm up first.** The typing drill repeats the words of your next run as often as you like. Hide the letters or the meaning to test yourself. |
 | ![The Dashboard with a goal deck, a streak, and the next suggestion](assets/dashboard.webp) | **Know what to play next.** The Dashboard shows your level, streak, and decks, and suggests the next run. Smart decks collect the words you often miss or keep confusing. |
-| ![A translation lesson corrected, with notes in Vietnamese](assets/lesson-feedback.webp) | **Go past single words.** Ask your agent for lessons: translation, writing, reading, new knowledge, or dictation. It explains your mistakes in Vietnamese. |
 
 Pictures show sample data.
 
@@ -114,6 +144,15 @@ English. Each card has the word, its Vietnamese meaning, US pronunciation,
 audio, and an example sentence in both languages.
 
 ## Questions
+
+**What do I need to use it?**
+
+- A Mac with an Apple silicon chip, not Intel, and macOS 27 or later. Both
+  are in Apple menu > About This Mac.
+- An AI agent that can connect to MCP servers running on your Mac. It writes
+  your words and lessons, so without one the app stays empty. To check
+  yours, look for "MCP" in its settings or help pages.
+- To read Vietnamese: every meaning, hint, and note is in Vietnamese.
 
 **Is it really free?** Yes. There is no account and nothing to buy in the
 app. The AI agent is your own, with its own plan and limits.

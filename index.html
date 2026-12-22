@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Speedrun English",
-  "description": "A free Mac typing game that teaches English vocabulary to Vietnamese speakers, with spaced repetition.",
+  "description": "A free Mac typing game that teaches English vocabulary to Vietnamese speakers, with spaced repetition, and with translation, writing, reading, and dictation lessons that your AI agent writes on the topic you ask for.",
   "url": "https://aslandev2k.github.io/speedrun-english-home/",
   "image": "https://aslandev2k.github.io/speedrun-english-home/assets/social-preview.jpg",
   "screenshot": "https://aslandev2k.github.io/speedrun-english-home/assets/hold-the-line-still.webp",
@@ -80,6 +80,7 @@
   .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); margin-top: 36px; align-items: start; }
   .two h3 { margin-top: 20px; }
   .two p { margin-top: 8px; color: var(--soft); }
+  .ask .two p { color: #c9dfe6; }
 
   .why { background: var(--deep); }
   .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 36px; list-style: none; padding: 0; }
@@ -98,6 +99,15 @@
   .pair.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
   .pair p { margin-top: 14px; color: var(--soft); }
 
+  .ask { background: #0f2f3a; }
+  .ask .lead, .ask .steps li span { color: #c9dfe6; }
+  .ask .steps li:last-child span { color: #c9dfe6; }
+  .ask .pair { margin-top: 40px; }
+  .ask .steps li, .ask .steps li:last-child { background: #17434f; }
+  .kinds { margin: 0; display: grid; gap: 16px; }
+  .kinds dt { font: 700 20px/1.2 "Chakra Petch", sans-serif; color: var(--beam); }
+  .kinds dd { margin: 4px 0 0; color: #dcebf0; }
+
   .fit { background: #2a1a52; }
   .fit ul { margin: 14px 0 0; padding-left: 22px; }
   .fit li { margin-top: 8px; }
@@ -112,6 +122,9 @@
   details:last-of-type { border-bottom: 1px solid var(--line); }
   summary { cursor: pointer; font-weight: 700; padding-block: 12px; }
   details p { padding-bottom: 16px; color: var(--soft); }
+  details ul { margin: 0; padding: 0 0 16px 22px; color: var(--soft); max-width: 66ch; }
+  details li + li { margin-top: 8px; }
+  details li b { color: var(--ink); }
   code { font: 15px ui-monospace, "SF Mono", Menlo, monospace; overflow-wrap: anywhere; }
 
   .end { background: linear-gradient(180deg, var(--night), #3b2472); text-align: center; }
@@ -137,6 +150,7 @@
     <a class="name" href="#top"><img src="assets/icon.png" alt="" width="34" height="34">Speedrun English</a>
     <a href="#games">Games</a>
     <a href="#why">Why it sticks</a>
+    <a href="#lessons">Lessons</a>
     <a href="#install">Install</a>
     <a href="#faq">Questions</a>
     <a class="get" data-download href="https://github.com/aslandev2k/speedrun-english-home/releases/latest">Download</a>
@@ -149,11 +163,12 @@
     <div>
       <h1>Learn English words by shooting them down</h1>
       <p class="lead">Speedrun English is a free Mac game for Vietnamese speakers. You see the meaning, you type the English word, and you try not to break your combo. Each word comes back when you are about to forget it.</p>
+      <p class="lead">Ready for more than words? <a href="#lessons">Ask for a lesson</a> on the topic you need, and your AI agent writes it for you and corrects your answers in Vietnamese.</p>
       <div class="act">
         <a class="get" data-download href="https://github.com/aslandev2k/speedrun-english-home/releases/latest">Download for Mac</a>
         <a href="#install">How to open it the first time</a>
       </div>
-      <p class="facts"><span data-version></span>Free, no account. macOS 27 or later, Apple silicon. You need your own <a href="#library">AI agent</a> to build the word library.</p>
+      <p class="facts"><span data-version></span>Free, no account. macOS 27 or later, Apple silicon. You also need an AI agent that connects to MCP servers: <a href="#need">what you need</a>.</p>
     </div>
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/hold-the-line-still.webp">
@@ -211,6 +226,41 @@
   </div>
 </section>
 
+<section class="band ask" id="lessons">
+  <div class="wrap">
+    <h2>Ask for a lesson. Your agent writes it for you.</h2>
+    <p class="lead">Ordering food, a job interview, the daily stand-up: name what you need in English, and get a lesson on it at your level.</p>
+    <div class="pair flip">
+      <dl class="kinds">
+        <div><dt>Translate</dt><dd>Put Vietnamese sentences into English.</dd></div>
+        <div><dt>Writing</dt><dd>Write a short text from a brief.</dd></div>
+        <div><dt>Reading and quiz</dt><dd>Read a text or a dialogue, then answer questions.</dd></div>
+        <div><dt>New knowledge</dt><dd>Read about something new, such as a grammar point.</dd></div>
+        <div><dt>Dictation</dt><dd>Hear one sentence and type what you hear.</dd></div>
+      </dl>
+      <img class="shot" src="assets/ask-for-a-lesson.webp" width="1756" height="1098" loading="lazy" alt="The New request form: translate and dictation are picked, the topic is ordering food in a restaurant, with 3 lessons of each kind and 15 minutes per lesson">
+    </div>
+    <ol class="steps">
+      <li><b>You ask</b><span>Pick one kind or several, type a topic, and choose 1 to 5 lessons of each kind, 10 to 60 minutes long.</span></li>
+      <li><b>It writes</b><span>Your agent reads your level and earlier results, then writes and reviews each lesson. Start the first while it writes the next.</span></li>
+      <li><b>You answer</b><span>Open hints one at a time when you are stuck. What you typed is kept if you leave.</span></li>
+      <li><b>It corrects</b><span>Each answer you wrote comes back as correct, close, or wrong, with a better version and a note in Vietnamese.</span></li>
+    </ol>
+    <div class="two">
+      <article>
+        <img class="shot" src="assets/lesson-feedback.webp" width="1360" height="840" loading="lazy" alt="Feedback on a translation lesson: each sentence corrected, with a note in Vietnamese on the mistake">
+        <h3>Know why it was wrong</h3>
+        <p>You see your sentence next to a better one, the kind of mistake, such as grammar or vocabulary, and the reason. Do the lesson again whenever you like.</p>
+      </article>
+      <article>
+        <img class="shot" src="assets/lesson-dictation.webp" width="1360" height="840" loading="lazy" alt="A dictation lesson: a play button, and a field with the sentence Could we move the meeting to Monday typed in">
+        <h3>Train your ear</h3>
+        <p>Play each dictation sentence as often as you need. The app marks dictation and quizzes the moment you submit.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="band">
   <div class="wrap">
     <div class="pair">
@@ -226,13 +276,6 @@
         <p>The typing drill repeats the words of your next run as often as you like. Hide the letters to test yourself, or hide the meaning. Nothing you do here is recorded.</p>
       </div>
       <img class="shot" src="assets/drill.webp" width="1600" height="1000" loading="lazy" alt="The typing drill: the word latency half typed under its Vietnamese meaning and an example sentence">
-    </div>
-    <div class="pair">
-      <div>
-        <h2>Go past single words</h2>
-        <p>Ask your AI agent for a lesson: translation, writing, reading, new knowledge, or dictation. It corrects what you wrote and explains each mistake in Vietnamese. The app marks dictation and multiple choice the moment you submit.</p>
-      </div>
-      <img class="shot" src="assets/lesson-feedback.webp" width="1600" height="1000" loading="lazy" alt="Feedback on a translation lesson: each sentence corrected, with a note in Vietnamese on the mistake">
     </div>
   </div>
 </section>
@@ -294,6 +337,13 @@
 <section class="band faq" id="faq">
   <div class="wrap">
     <h2 style="margin-bottom:28px">Questions</h2>
+    <details open id="need"><summary>What do I need to use it?</summary>
+      <ul>
+        <li><b>A Mac</b> with an Apple silicon chip, not Intel, and macOS 27 or later. Both are in Apple menu &gt; About This Mac.</li>
+        <li><b>An AI agent that can connect to MCP servers</b> running on your Mac. It writes your words and lessons, so without one the app stays empty. To check yours, look for "MCP" in its settings or help pages.</li>
+        <li><b>Vietnamese</b>, because every meaning, hint, and note is in Vietnamese.</li>
+      </ul>
+    </details>
     <details><summary>Is it really free?</summary><p>Yes. The app costs nothing and has no account, no ads, and nothing to buy inside it. The AI agent you connect is your own, with its own plan and limits.</p></details>
     <details><summary>Can I use it if I do not read Vietnamese?</summary><p>Not yet. The app's screens are in English, but every meaning and hint is in Vietnamese.</p></details>
     <details><summary>Does it work without the internet?</summary><p>Yes, once your library is built. Games, reviews, and progress run on your Mac. The app goes online only to check for updates. When your agent asks for it, the helper inside the app also looks words up on English Wiktionary.</p></details>
