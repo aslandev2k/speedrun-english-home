@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Speedrun English: free Mac game to learn English vocabulary</title>
-<meta name="description" content="A free Mac typing game that teaches English vocabulary to Vietnamese speakers. See the meaning, type the word, keep the combo alive. Spaced repetition brings each word back when you are about to forget it.">
+<meta name="description" content="Bored of flashcards, and still forgetting English words? A free Mac typing game for Vietnamese speakers: see the meaning, type the word from memory, and spaced repetition brings it back in time.">
 <link rel="canonical" href="https://aslandev2k.github.io/speedrun-english-home/">
 <link rel="icon" type="image/png" href="assets/icon.png">
 <meta name="theme-color" content="#0b081c">
@@ -99,6 +99,14 @@
   .pair.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
   .pair p { margin-top: 14px; color: var(--soft); }
 
+  .mission .pair p { font-size: 19px; }
+  .mission .goal { background: var(--chute); color: #2b0f00; border-radius: 14px; padding: clamp(24px, 3.4vw, 44px); }
+  .mission .goal h3 { font-size: 18px; }
+  .mission .pair .goal p { font: 700 clamp(26px, 3.2vw, 40px)/1.15 "Chakra Petch", sans-serif; color: inherit; margin-top: 12px; text-wrap: balance; }
+  .fix { margin: clamp(32px, 4vw, 52px) 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px clamp(28px, 4vw, 56px); }
+  .fix dt { font: 700 22px/1.2 "Chakra Petch", sans-serif; color: var(--chute); }
+  .fix dd { margin: 8px 0 0; color: var(--soft); max-width: 66ch; }
+
   .ask { background: #0f2f3a; }
   .ask .lead, .ask .steps li span { color: #c9dfe6; }
   .ask .steps li:last-child span { color: #c9dfe6; }
@@ -137,7 +145,7 @@
     .pair.flip > :first-child { order: 0; }
     .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .steps li, .steps li:first-child, .steps li:last-child { border-radius: 8px; }
-    .points { grid-template-columns: minmax(0, 1fr); }
+    .points, .fix { grid-template-columns: minmax(0, 1fr); }
     header a:not(.name):not(.get) { display: none; }
   }
   @media (max-width: 480px) { .steps { grid-template-columns: minmax(0, 1fr); } }
@@ -148,8 +156,9 @@
 <header>
   <div class="wrap">
     <a class="name" href="#top"><img src="assets/icon.png" alt="" width="34" height="34">Speedrun English</a>
+    <a href="#mission">Why it exists</a>
     <a href="#games">Games</a>
-    <a href="#why">Why it sticks</a>
+    <a href="#why">How it sticks</a>
     <a href="#lessons">Lessons</a>
     <a href="#install">Install</a>
     <a href="#faq">Questions</a>
@@ -162,7 +171,7 @@
   <div class="wrap">
     <div>
       <h1>Learn English words by shooting them down</h1>
-      <p class="lead">Speedrun English is a free Mac game for Vietnamese speakers. You see the meaning, you type the English word, and you try not to break your combo. Each word comes back when you are about to forget it.</p>
+      <p class="lead">You study English words, get bored, stop, and forget them. Speedrun English is a free Mac game for Vietnamese speakers that turns those reviews into something you want to play again: see the meaning, type the word, keep the combo.</p>
       <p class="lead">Ready for more than words? <a href="#lessons">Ask for a lesson</a> on the topic you need, and your AI agent writes it for you and corrects your answers in Vietnamese.</p>
       <div class="act">
         <a class="get" data-download href="https://github.com/aslandev2k/speedrun-english-home/releases/latest">Download for Mac</a>
@@ -174,6 +183,27 @@
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/hold-the-line-still.webp">
       <img class="shot" src="assets/hold-the-line.webp" width="960" height="600" alt="Hold the Line being played: crates marked with Vietnamese meanings fall by parachute, and typing customer, weather, and deadline makes a cannon blow each one up">
     </picture>
+  </div>
+</section>
+
+<section class="band mission" id="mission">
+  <div class="wrap">
+    <div class="pair">
+      <div>
+        <h2>Learning words is easy to start and easy to quit</h2>
+        <p>You save a list, review it for a week, then skip a day. A month later you still recognize the words, but they do not come when you have to write them.</p>
+      </div>
+      <div class="goal">
+        <h3>The mission</h3>
+        <p>Make English vocabulary impossible to put down, so you finish the deck and keep the words.</p>
+      </div>
+    </div>
+    <dl class="fix">
+      <div><dt>It gets boring, so you stop</dt><dd>Every review is a run of an arcade game, one to three minutes long, with your own record to beat. You come back for the combo, and the reviews get done.</dd></div>
+      <div><dt>You know the word, but cannot write it</dt><dd>You see the meaning and type the whole English word from memory, the same thing you do in an email or a chat.</dd></div>
+      <div><dt>You learn it, then lose it</dt><dd>Spaced repetition brings each word back when you are about to forget it, and keeps testing it on later days.</dd></div>
+      <div><dt>The list is not about your life</dt><dd>Your AI agent builds the decks and lessons you ask for: the words of your job, your trip, or your next interview.</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -201,8 +231,8 @@
 
 <section class="band why" id="why">
   <div class="wrap">
-    <h2>You recognize the word. Can you produce it?</h2>
-    <p class="lead">Picking one answer out of four lets you guess. Here you type the whole word from memory, and the app decides when you have really learned it.</p>
+    <h2>Wrong is wrong, and that is why it sticks</h2>
+    <p class="lead">Picking one answer out of four lets you guess, and "I knew that one" lets you off. Here a typo is a mistake, and a word counts as learned only when your typing proves it.</p>
     <ol class="steps">
       <li><b>New</b><span>Look the word over first: meaning, US pronunciation, audio, and an example sentence.</span></li>
       <li><b>Learning</b><span>You have met it in a game. One mistake sends the count back to zero.</span></li>

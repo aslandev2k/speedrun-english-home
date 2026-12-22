@@ -36,20 +36,25 @@ comes back when you are about to forget it. When you want more than words,
 - An AI agent that supports MCP servers. The app comes with no words, and
   your agent [builds your library](#your-first-launch).
 
-## Why play this instead of flipping flashcards?
+## What problem does it solve?
 
-- **You produce the word.** Picking one answer out of four lets you guess.
-  Here you type the whole word from memory.
-- **"Learned" has to be earned.** You type a word right three times in a
-  row, with other words in between, and answers with a hint do not count.
-  Mastered takes three more reviews on three different days, the last at
-  least a week after you learned it.
-- **Reviews schedule themselves.** [FSRS](https://docs.ankiweb.net/deck-options.html#fsrs),
-  the scheduler that Anki also offers, picks the day each word returns.
-- **It is hard to stop.** The score is your longest combo, against your own
-  record. There are no coins, ads, or leaderboards.
-- **It is private.** There is no account, and your words, answers, and
-  history stay on your Mac.
+Learning words is easy to start and easy to quit. You save a list, review it
+for a week, then skip a day. A month later you still recognize the words, but
+they do not come when you have to write them.
+
+> **The mission:** make English vocabulary impossible to put down, so you
+> finish the deck and keep the words.
+
+| The problem | What Speedrun English does |
+| --- | --- |
+| It gets boring, so you stop | Every review is a run of an arcade game, one to three minutes long, with your own record to beat. You come back for the combo, and the reviews get done. |
+| You know the word, but cannot write it | You see the meaning and type the whole English word from memory. No guessing one answer out of four. |
+| You think you know it, but you do not | Wrong is wrong, typos included. A word is Learned after three right answers in a row, with other words in between and no hint. |
+| You learn it, then lose it | [FSRS](https://docs.ankiweb.net/deck-options.html#fsrs), the scheduler that Anki also offers, brings each word back in time. Mastered takes three more reviews on three different days, the last at least a week after you learned it. |
+| The list is not about your life | Your AI agent builds the decks and [lessons](#lessons-on-the-topic-you-ask-for) you ask for: the words of your job, your trip, or your next interview. |
+
+There are no coins, ads, leaderboards, or accounts. Your words, answers, and
+history stay on your Mac.
 
 ## The games
 
