@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speedrun English: free Mac game to learn English vocabulary</title>
+<meta name="description" content="A free Mac typing game that teaches English vocabulary to Vietnamese speakers. See the meaning, type the word, keep the combo alive. Spaced repetition brings each word back when you are about to forget it.">
+<link rel="canonical" href="https://aslandev2k.github.io/speedrun-english-home/">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<meta name="theme-color" content="#0b081c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Speedrun English">
+<meta property="og:title" content="Learn English words by shooting them down">
+<meta property="og:description" content="A free Mac typing game for Vietnamese speakers, with spaced repetition behind it.">
+<meta property="og:url" content="https://aslandev2k.github.io/speedrun-english-home/">
+<meta property="og:image" content="https://aslandev2k.github.io/speedrun-english-home/assets/social-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Hold the Line, a game in Speedrun English: a cannon shoots down a crate as the word weather is typed">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Speedrun English",
+  "description": "A free Mac typing game that teaches English vocabulary to Vietnamese speakers, with spaced repetition.",
+  "url": "https://aslandev2k.github.io/speedrun-english-home/",
+  "image": "https://aslandev2k.github.io/speedrun-english-home/assets/social-preview.jpg",
+  "screenshot": "https://aslandev2k.github.io/speedrun-english-home/assets/hold-the-line-still.webp",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "macOS 27 or later, Apple silicon",
+  "downloadUrl": "https://github.com/aslandev2k/speedrun-english-home/releases/latest",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Chakra+Petch:wght@600;700&display=swap">
+<style>
+  :root {
+    color-scheme: dark;
+    --night: #0b081c; --deep: #120d2e; --panel: #1a1440; --line: #3a3170;
+    --ink: #f4f2fb; --soft: #c3bddb; --beam: #7fe0f5; --chute: #ff8a4c; --right: #7ee7a2;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { margin: 0; background: var(--night); color: var(--ink); font: 17px/1.6 "Be Vietnam Pro", -apple-system, system-ui, sans-serif; overflow-x: clip; }
+  img { display: block; max-width: 100%; height: auto; }
+  a { color: var(--beam); text-underline-offset: 3px; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--beam); outline-offset: 3px; border-radius: 6px; }
+  h1, h2, h3 { font-family: "Chakra Petch", "Be Vietnam Pro", sans-serif; line-height: 1.1; margin: 0; text-wrap: balance; }
+  h1 { font-size: clamp(36px, 5vw, 60px); }
+  h2 { font-size: clamp(28px, 3.4vw, 42px); }
+  h3 { font-size: 22px; line-height: 1.2; }
+  p { margin: 0; max-width: 66ch; }
+  .wrap { max-width: 1200px; margin-inline: auto; }
+  .band { padding: clamp(48px, 7vw, 96px) max(5vw, 16px); }
+  .soft { color: var(--soft); }
+  .lead { font-size: 19px; color: var(--soft); margin-top: 16px; }
+  .shot { border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0, 0, 0, .45); width: 100%; }
+
+  header { position: sticky; top: 0; z-index: 2; background: rgba(11, 8, 28, .92); padding: 10px max(5vw, 16px); }
+  header .wrap { display: flex; align-items: center; gap: 24px; }
+  .name { display: flex; align-items: center; gap: 10px; font: 700 18px "Chakra Petch", sans-serif; color: var(--ink); text-decoration: none; margin-right: auto; }
+  .name img { width: 34px; height: 34px; }
+  header a:not(.name):not(.get) { color: var(--soft); text-decoration: none; font-size: 15px; padding-block: 10px; }
+  header a:not(.name):not(.get):hover { color: var(--ink); }
+
+  .get { display: inline-flex; align-items: center; min-height: 48px; padding: 10px 22px; border-radius: 10px; background: var(--beam); color: #06212a; font-weight: 700; text-decoration: none; }
+  .get:hover { background: #a5ecfb; }
+  header .get { min-height: 44px; padding: 8px 16px; font-size: 15px; }
+
+  .hero { background: linear-gradient(180deg, #17103f 0%, #3b2472 46%, #8a4658 82%, var(--night) 100%); padding-top: clamp(32px, 5vw, 64px); }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
+  .hero .lead { color: #e4def5; }
+  .act { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 28px; }
+  .act a:not(.get) { color: var(--ink); }
+  .facts { margin-top: 18px; font-size: 15px; color: #e4def5; }
+
+  .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); margin-top: 36px; align-items: start; }
+  .two h3 { margin-top: 20px; }
+  .two p { margin-top: 8px; color: var(--soft); }
+
+  .why { background: var(--deep); }
+  .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 36px; list-style: none; padding: 0; }
+  .steps li { padding: 22px 20px 24px; background: var(--panel); border-radius: 4px; }
+  .steps li:first-child { border-radius: 14px 4px 4px 14px; }
+  .steps li:last-child { border-radius: 4px 14px 14px 4px; background: #14382c; }
+  .steps b { font: 700 24px "Chakra Petch", sans-serif; display: block; margin-bottom: 8px; }
+  .steps span { color: var(--soft); font-size: 16px; display: block; }
+  .steps li:last-child span { color: #c6e8d4; }
+  .points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px clamp(24px, 4vw, 56px); margin-top: 44px; }
+  .points p { margin-top: 8px; color: var(--soft); }
+
+  .pair { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
+  .pair + .pair { margin-top: clamp(48px, 7vw, 88px); }
+  .pair.flip > :first-child { order: 2; }
+  .pair.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .pair p { margin-top: 14px; color: var(--soft); }
+
+  .fit { background: #2a1a52; }
+  .fit ul { margin: 14px 0 0; padding-left: 22px; }
+  .fit li { margin-top: 8px; }
+  .fit .no { color: var(--soft); }
+
+  ol.do { margin: 28px 0 0; padding: 0; list-style: none; counter-reset: n; display: grid; gap: 18px; max-width: 760px; }
+  ol.do li { counter-increment: n; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 16px; }
+  ol.do li::before { content: counter(n); width: 44px; height: 44px; border-radius: 50%; background: var(--chute); color: #2b0f00; font: 700 20px/44px "Chakra Petch", sans-serif; text-align: center; }
+
+  .faq { background: var(--deep); }
+  details { border-top: 1px solid var(--line); padding-block: 6px; max-width: 860px; }
+  details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 700; padding-block: 12px; }
+  details p { padding-bottom: 16px; color: var(--soft); }
+  code { font: 15px ui-monospace, "SF Mono", Menlo, monospace; overflow-wrap: anywhere; }
+
+  .end { background: linear-gradient(180deg, var(--night), #3b2472); text-align: center; }
+  .end p { margin: 14px auto 28px; }
+  footer { padding: 28px max(5vw, 16px); font-size: 15px; color: var(--soft); background: #0b081c; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; }
+
+  @media (max-width: 900px) {
+    .hero .wrap, .two, .pair, .pair.flip { grid-template-columns: minmax(0, 1fr); }
+    .pair.flip > :first-child { order: 0; }
+    .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .steps li, .steps li:first-child, .steps li:last-child { border-radius: 8px; }
+    .points { grid-template-columns: minmax(0, 1fr); }
+    header a:not(.name):not(.get) { display: none; }
+  }
+  @media (max-width: 480px) { .steps { grid-template-columns: minmax(0, 1fr); } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="name" href="#top"><img src="assets/icon.png" alt="" width="34" height="34">Speedrun English</a>
+    <a href="#games">Games</a>
+    <a href="#why">Why it sticks</a>
+    <a href="#install">Install</a>
+    <a href="#faq">Questions</a>
+    <a class="get" data-download href="https://github.com/aslandev2k/speedrun-english-home/releases/latest">Download</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Learn English words by shooting them down</h1>
+      <p class="lead">Speedrun English is a free Mac game for Vietnamese speakers. You see the meaning, you type the English word, and you try not to break your combo. Each word comes back when you are about to forget it.</p>
+      <div class="act">
+        <a class="get" data-download href="https://github.com/aslandev2k/speedrun-english-home/releases/latest">Download for Mac</a>
+        <a href="#install">How to open it the first time</a>
+      </div>
+      <p class="facts"><span data-version></span>Free, no account. macOS 27 or later, Apple silicon. You need your own <a href="#library">AI agent</a> to build the word library.</p>
+    </div>
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/hold-the-line-still.webp">
+      <img class="shot" src="assets/hold-the-line.webp" width="960" height="600" alt="Hold the Line being played: crates marked with Vietnamese meanings fall by parachute, and typing customer, weather, and deadline makes a cannon blow each one up">
+    </picture>
+  </div>
+</section>
+
+<section class="band" id="games">
+  <div class="wrap">
+    <h2>Two games, one keyboard</h2>
+    <p class="lead">A run of 20 words lasts about one to three minutes. Your score is your longest combo, and the only player you have to beat is you.</p>
+    <div class="two">
+      <article>
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/letter-rise-still.webp">
+          <img class="shot" src="assets/letter-rise.webp" width="960" height="600" loading="lazy" alt="Letter Rise being played: the words discuss, attend, and invite are spelled from a grid of sixteen letters">
+        </picture>
+        <h3>Letter Rise</h3>
+        <p>Spell the word from a grid of sixteen letters before the time bank runs dry. Play it from the meaning, or by ear alone. A wrong spelling costs time and breaks the combo.</p>
+      </article>
+      <article>
+        <img class="shot" src="assets/hold-the-line-lock.webp" width="1600" height="1000" loading="lazy" alt="The second half of Hold the Line: the shields are down and the railgun locks onto a crate as the word customer is typed">
+        <h3>Hold the Line</h3>
+        <p>An airship drops crates carrying Vietnamese meanings. Type the English word to shoot each one down. Every crate that lands charges the enemy's weapon, and several fall at once.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band why" id="why">
+  <div class="wrap">
+    <h2>You recognize the word. Can you produce it?</h2>
+    <p class="lead">Picking one answer out of four lets you guess. Here you type the whole word from memory, and the app decides when you have really learned it.</p>
+    <ol class="steps">
+      <li><b>New</b><span>Look the word over first: meaning, US pronunciation, audio, and an example sentence.</span></li>
+      <li><b>Learning</b><span>You have met it in a game. One mistake sends the count back to zero.</span></li>
+      <li><b>Learned</b><span>Typed right three times in a row, with other words in between. Answers with a hint do not count.</span></li>
+      <li><b>Mastered</b><span>Still right in three reviews on three different days, the last at least a week after you learned it.</span></li>
+    </ol>
+    <div class="points">
+      <div>
+        <h3>Reviews schedule themselves</h3>
+        <p>FSRS, the spaced repetition scheduler that Anki also offers, picks the day each word returns. The Dashboard tells you what to play next.</p>
+      </div>
+      <div>
+        <h3>Weak words find you</h3>
+        <p>Smart decks collect the words you often miss, the ones you keep confusing, and the ones you marked tough.</p>
+      </div>
+      <div>
+        <h3>You set the pace</h3>
+        <p>Choose from 10 to 100 new words a day. Before you switch, the app shows the study time and the reviews each choice brings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="pair">
+      <div>
+        <h2>One more run, and a record to beat</h2>
+        <p>Results shows your longest combo next to your best, and every word you missed with the letters you got wrong. Press R to play again, or M to practice only the misses.</p>
+      </div>
+      <img class="shot" src="assets/results.webp" width="1600" height="1000" loading="lazy" alt="The Results screen: a new personal best of 24 in a row, beside the list of words with each mistake marked">
+    </div>
+    <div class="pair flip">
+      <div>
+        <h2>Warm up without pressure</h2>
+        <p>The typing drill repeats the words of your next run as often as you like. Hide the letters to test yourself, or hide the meaning. Nothing you do here is recorded.</p>
+      </div>
+      <img class="shot" src="assets/drill.webp" width="1600" height="1000" loading="lazy" alt="The typing drill: the word latency half typed under its Vietnamese meaning and an example sentence">
+    </div>
+    <div class="pair">
+      <div>
+        <h2>Go past single words</h2>
+        <p>Ask your AI agent for a lesson: translation, writing, reading, new knowledge, or dictation. It corrects what you wrote and explains each mistake in Vietnamese. The app marks dictation and multiple choice the moment you submit.</p>
+      </div>
+      <img class="shot" src="assets/lesson-feedback.webp" width="1600" height="1000" loading="lazy" alt="Feedback on a translation lesson: each sentence corrected, with a note in Vietnamese on the mistake">
+    </div>
+  </div>
+</section>
+
+<section class="band why" id="library">
+  <div class="wrap">
+    <div class="pair flip">
+      <div>
+        <h2>The words are yours, not a fixed list</h2>
+        <p>The app comes with no words. An AI agent you already use builds your library on your Mac, so you can ask for IT terms, interview English, or whatever you need next.</p>
+        <p>On first launch the app gives you a setup to paste into your agent's MCP settings and a prompt to send. The agent then writes 200 cards, 40 for each level from A1 to C1. A 30-second typing test and a placement test find the level you start at.</p>
+        <p>This first build takes a while. You can close the app and come back: nothing is lost.</p>
+      </div>
+      <img class="shot" src="assets/library.webp" width="1600" height="1000" loading="lazy" alt="First launch: the levels A1 to C1 filling up with cards while a log shows what the AI agent is doing">
+    </div>
+  </div>
+</section>
+
+<section class="band fit">
+  <div class="wrap">
+    <h2>Is it for you?</h2>
+    <div class="two">
+      <div>
+        <h3>Download it if</h3>
+        <ul>
+          <li>you read Vietnamese and want a bigger English vocabulary;</li>
+          <li>you know words when you read them, but they vanish when you write;</li>
+          <li>you sit at a Mac all day and would rather play than study;</li>
+          <li>you already use an AI agent that supports MCP servers.</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3>Skip it for now if</h3>
+        <ul>
+          <li>your Mac has an Intel chip or a macOS older than 27;</li>
+          <li>you want an app on your phone;</li>
+          <li>you want to practice speaking;</li>
+          <li>you want a ready-made word list with nothing to set up.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="wrap">
+    <h2>How to install it</h2>
+    <p class="lead">Speedrun English is not notarized by Apple, so macOS stops it once. Here is the way through.</p>
+    <ol class="do">
+      <li><p>Download the <code>.dmg</code> file from the <a href="https://github.com/aslandev2k/speedrun-english-home/releases/latest">latest release</a>, open it, and drag <b>Speedrun EN</b> onto <b>Applications</b>.</p></li>
+      <li><p>Open Speedrun EN. macOS says it could not check the app. Click <b>Done</b>, not Move to Trash.</p></li>
+      <li><p>Open <b>System Settings &gt; Privacy &amp; Security</b>, scroll to the message about Speedrun EN, and click <b>Open Anyway</b>. Confirm, then click <b>Open</b>.</p></li>
+      <li><p>Follow the first launch: connect your AI agent, take the two tests, and play.</p></li>
+    </ol>
+    <p class="soft" style="margin-top:24px">Want to check the file first? Each release has a <code>SHA256SUMS.txt</code> to compare it with.</p>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <h2 style="margin-bottom:28px">Questions</h2>
+    <details><summary>Is it really free?</summary><p>Yes. The app costs nothing and has no account, no ads, and nothing to buy inside it. The AI agent you connect is your own, with its own plan and limits.</p></details>
+    <details><summary>Can I use it if I do not read Vietnamese?</summary><p>Not yet. The app's screens are in English, but every meaning and hint is in Vietnamese.</p></details>
+    <details><summary>Does it work without the internet?</summary><p>Yes, once your library is built. Games, reviews, and progress run on your Mac. The app goes online only to check for updates. When your agent asks for it, the helper inside the app also looks words up on English Wiktionary.</p></details>
+    <details><summary>Where does my data go?</summary><p>Nowhere. Your words, answers, and history stay in a folder on your Mac. The agent you connect can read your library and suggest changes, and what it does with what it reads depends on the agent you choose.</p></details>
+    <details><summary>Do I have to install every update by hand?</summary><p>No. The app checks once a day, verifies the signature, and updates itself, never in the middle of a run. Your words, decks, and history stay as they are.</p></details>
+    <details><summary>How do I remove it?</summary><p>Move Speedrun EN to the Trash. To delete your data too, remove <code>~/Library/Application Support/Speedrun English</code>.</p></details>
+    <details><summary>Something is broken, or I have an idea. Where do I say so?</summary><p>Open an <a href="https://github.com/aslandev2k/speedrun-english-home/issues">issue on GitHub</a>. Every error screen has a Copy Details button that makes a report easy, with no words or answers in it.</p></details>
+  </div>
+</section>
+
+<section class="band end">
+  <div class="wrap">
+    <h2>One more run. Then one more word.</h2>
+    <p class="soft">Free for Macs with Apple silicon, macOS 27 or later.</p>
+    <a class="get" data-download href="https://github.com/aslandev2k/speedrun-english-home/releases/latest">Download for Mac</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Speedrun English by <a href="https://github.com/aslandev2k">aslandev2k</a></span>
+    <a href="https://github.com/aslandev2k/speedrun-english-home/releases">What's new</a>
+    <a href="https://github.com/aslandev2k/speedrun-english-home">GitHub</a>
+    <a href="https://github.com/aslandev2k/speedrun-english-home/issues">Report a problem</a>
+    <span>Pictures show sample data.</span>
+  </div>
+</footer>
+
+<script>
+{
+  // The update feed next to this page names the newest version and its disk image. With it, the
+  // buttons download the file at once; without it, they still open the latest release.
+  const load = async () => {
+    const reply = await fetch('appcast.xml');
+    if (!reply.ok) return;
+    const feed = new DOMParser().parseFromString(await reply.text(), 'text/xml');
+    const item = feed.querySelector('item');
+    const file = item?.querySelector('enclosure');
+    const url = file?.getAttribute('url') ?? '';
+    if (!url.startsWith('https://github.com/aslandev2k/speedrun-english-home/releases/download/')) return;
+    // On a phone or another computer the release page says more than a file that cannot open.
+    if (/Macintosh/.test(navigator.userAgent)) {
+      for (const link of document.querySelectorAll('[data-download]')) link.href = url;
+    }
+    const version = item.getElementsByTagName('sparkle:shortVersionString')[0]?.textContent;
+    const size = Math.round(Number(file.getAttribute('length')) / 1e6);
+    if (version && size) document.querySelector('[data-version]').textContent = `Version ${version}, ${size} MB. `;
+  };
+  load().catch(() => {});
+}
+</script>
+</body>
+</html>

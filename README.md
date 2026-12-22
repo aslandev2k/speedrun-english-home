@@ -1,104 +1,144 @@
-# Speedrun English
+<p align="center">
+  <img src="assets/icon.png" width="96" alt="">
+</p>
 
-**One more run. Then one more word.**
+<h1 align="center">Speedrun English</h1>
 
-Speedrun English turns learning English into the kind of game you cannot
-put down: short runs, a combo that begs not to break, and a personal best
-that is always one minute away. Behind the rush, spaced reviews make sure
-every word you clear stays cleared.
+<p align="center">
+  <b>Learn English words by shooting them down.</b><br>
+  A free Mac typing game for Vietnamese speakers, with spaced repetition behind it.
+</p>
 
-Meanings, hints and notes are in Vietnamese.
+<p align="center">
+  <a href="https://github.com/aslandev2k/speedrun-english-home/releases/latest"><b>Download for Mac</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://aslandev2k.github.io/speedrun-english-home/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="#install">How to install</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/aslandev2k/speedrun-english-home/releases">What's new</a>
+</p>
 
-Everything stays on your Mac: no account, and the app itself connects to
-the internet only to check for updates. Your words reach only the AI agent
-you choose to connect (see [Privacy](#privacy)).
+![Hold the Line being played: typing customer, weather, and deadline blows up crates marked with their Vietnamese meanings](assets/hold-the-line.gif)
 
-Needs macOS 27 or later on a Mac with Apple silicon.
+You see the meaning. You type the English word. You try not to break your
+combo. A run of 20 words lasts about one to three minutes, and each word
+comes back when you are about to forget it.
 
-**[Download the latest version](https://github.com/aslandev2k/speedrun-english-home/releases/latest)**
+**Before you download, you need:**
 
-## What's inside
+- macOS 27 or later on a Mac with Apple silicon.
+- To read Vietnamese: every meaning, hint, and note is in Vietnamese.
+- An AI agent that supports MCP servers. The app comes with no words, and
+  your agent [builds your library](#your-first-launch).
 
-- **Two games.** Letter Rise: spell each word from a grid of sixteen
-  letters, from its meaning or by ear. Hold the Line: an airship drops
-  supply crates carrying meanings, and you shoot each one down by typing
-  its English word.
-- **Runs.** Pick a game, a mode (Learn New, Review, Mixed, or Extra
-  practice), a difficulty and Hardcore, look the words over in Preview,
-  or type them there as a drill, then play. Each run is scored by its
-  longest combo, against your personal best for that game and channel.
-- **Your own library.** An AI agent you connect builds your library on
-  your Mac. A 30-second typing test and a placement test then find the
-  level you start at.
-- **Dashboard and Progress.** Your level, today's goals and streak at a
-  glance, and how far you have come with each deck over time.
-- **Decks.** Every deck in one table, decks of your own, and a goal deck to
-  work toward. Smart decks gather the words that need you: due for review,
-  often wrong, easily confused, or marked tough by you.
-- **History and Reported.** Look back at past runs and the words you missed.
-  Report a card that looks wrong and follow it in Reported.
-- **Lessons.** Ask your agent for lessons (translate, writing, reading,
-  new knowledge, dictation) in the LESSONS tab. The app marks choices and
-  dictations the moment you submit; your agent marks typed answers and
-  writes notes on the dictation sentences you missed.
+## Why play this instead of flipping flashcards?
+
+- **You produce the word.** Picking one answer out of four lets you guess.
+  Here you type the whole word from memory.
+- **"Learned" has to be earned.** You type a word right three times in a
+  row, with other words in between, and answers with a hint do not count.
+  Mastered takes three more reviews on three different days, the last at
+  least a week after you learned it.
+- **Reviews schedule themselves.** [FSRS](https://docs.ankiweb.net/deck-options.html#fsrs),
+  the scheduler that Anki also offers, picks the day each word returns.
+- **It is hard to stop.** The score is your longest combo, against your own
+  record. There are no coins, ads, or leaderboards.
+- **It is private.** There is no account, and your words, answers, and
+  history stay on your Mac.
+
+## The games
+
+**Hold the Line** (above). An airship drops crates carrying Vietnamese
+meanings. Type the English word to shoot each one down. Every crate that
+lands charges the enemy's weapon, and several fall at once.
+
+**Letter Rise.** Spell the word from a grid of sixteen letters before the
+time bank runs dry, from its meaning or by ear alone.
+
+![Letter Rise being played: discuss, attend, and invite are spelled from a grid of sixteen letters](assets/letter-rise.gif)
+
+Both have four difficulties, and a Hardcore option that ends the run when
+your lives run out.
+
+## What else it does
+
+| | |
+| --- | --- |
+| ![Results: a new personal best of 24 in a row, with every mistake marked](assets/results.webp) | **See what you missed.** Results shows your record and every wrong word, letter by letter. Press R to play again, or M to practice only the misses. |
+| ![The typing drill with the word latency half typed](assets/drill.webp) | **Warm up first.** The typing drill repeats the words of your next run as often as you like. Hide the letters or the meaning to test yourself. |
+| ![The Dashboard with a goal deck, a streak, and the next suggestion](assets/dashboard.webp) | **Know what to play next.** The Dashboard shows your level, streak, and decks, and suggests the next run. Smart decks collect the words you often miss or keep confusing. |
+| ![A translation lesson corrected, with notes in Vietnamese](assets/lesson-feedback.webp) | **Go past single words.** Ask your agent for lessons: translation, writing, reading, new knowledge, or dictation. It explains your mistakes in Vietnamese. |
+
+Pictures show sample data.
 
 ## Install
 
 1. Download `Speedrun-English-<version>.dmg` from the
    [latest release](https://github.com/aslandev2k/speedrun-english-home/releases/latest).
 2. Open it and drag **Speedrun EN** onto **Applications**.
-3. Open Speedrun EN from Applications. The first time, macOS stops it with
-   a message that it could not check the app, because Speedrun English is
-   not notarized by Apple. Click **Done** (not Move to Trash).
+3. Open Speedrun EN from Applications. The first time, macOS says it could
+   not check the app, because Speedrun English is not notarized by Apple.
+   Click **Done** (not Move to Trash).
 4. Open **System Settings > Privacy & Security**, scroll down to the
    message about Speedrun EN, and click **Open Anyway**. Confirm with your
    password or Touch ID, then click **Open**.
 
 You only do this once. A new version may ask once more.
 
-If you prefer, `Speedrun-English-<version>.zip` holds the same app. To
-check a download, compare it with `SHA256SUMS.txt` in the release:
+`Speedrun-English-<version>.zip` holds the same app. To check your
+download, keep both files and `SHA256SUMS.txt` from the release in one
+folder and run:
 
 ```sh
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-## Permissions
+## Your first launch
 
-Speedrun English asks for one permission, and only when a lesson needs it:
-**Notifications**, so you know when a lesson or its feedback is ready while
-the app is in the background.
+1. The app gives you a setup to paste into your agent's MCP settings, and
+   a prompt to send.
+2. Your agent writes 200 cards, 40 for each level from A1 to C1, and you
+   watch the levels fill up. This takes a while. You can close the app and
+   come back: nothing is lost.
+3. A 30-second typing test and a placement test find the level you start at.
 
-## Updates
+After that, ask for any deck you need, such as IT terms or interview
+English. Each card has the word, its Vietnamese meaning, US pronunciation,
+audio, and an example sentence in both languages.
 
-Speedrun English checks for a new version once a day, the first time you
-open it, then downloads it, verifies its signature, replaces the old
-version, and relaunches. It never relaunches during a run: the update
-waits until the run ends. Updates never touch your words, decks, history
-or settings.
+## Questions
 
-MENU > About (Command-I) shows the version you use, what is new in it, and
-Check for Updates.
+**Is it really free?** Yes. There is no account and nothing to buy in the
+app. The AI agent is your own, with its own plan and limits.
 
-## Privacy
+**Does it work offline?** Yes, once your library is built. New cards and
+lessons need your agent.
 
-Your words, decks, answers and history live in a folder on your Mac. The
-app sends none of it anywhere: it goes online only to check for updates.
+**How does it update?** The app checks once a day, the first time you open
+it, then downloads the new version, verifies its signature, and relaunches.
+It never does so during a run, and never touches your words, decks,
+history, or settings. MENU > About (Command-I) checks at once.
 
-An AI agent you connect works through a small helper inside the app. The
-helper can read your library and suggest changes; nothing changes until
-the app has checked a suggestion and applied it. When your agent asks
-it to, the helper looks words up on English Wiktionary, one page at a
-time. What your agent does with what it reads is up to the agent you
-choose.
+**What permissions does it ask for?** One, and only when a lesson needs it:
+Notifications, so you know when a lesson or its feedback is ready.
 
-## This repository
+**What leaves my Mac?** The app goes online only to check for updates. Your
+agent works through a small helper inside the app: it can read your library
+and suggest changes, and nothing changes until the app has checked them.
+When your agent asks, the helper looks words up on English Wiktionary, one
+page at a time. What your agent does with what it reads is up to the agent
+you choose.
 
-This repository serves Speedrun English's downloads and its update feed:
+**How do I remove it?** Move Speedrun EN to the Trash. To delete your data
+too, remove `~/Library/Application Support/Speedrun English`.
 
-- `appcast.xml` is the feed the app reads, at
-  https://aslandev2k.github.io/speedrun-english-home/appcast.xml. Each
-  entry is signed with the app's own update key.
-- `notes/<version>.html` are the release notes of each version.
-- Each release holds the disk image, a zip of the same app, and
-  `SHA256SUMS.txt`.
+**Found a bug, or have an idea?** Open an
+[issue](https://github.com/aslandev2k/speedrun-english-home/issues). If you
+like the game, a star helps other learners find it.
+
+## About this repository
+
+It holds the downloads, the website, and the update feed, not the source
+code. The app reads `appcast.xml`, where each version is signed with the
+app's own update key, and `notes/` holds the release notes.
