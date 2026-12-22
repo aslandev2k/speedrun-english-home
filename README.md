@@ -25,17 +25,18 @@ Needs macOS 27 or later on a Mac with Apple silicon.
   its English word.
 - **Runs.** Pick a game, a mode (Learn New, Review, Mixed, or Extra
   practice), a difficulty and Hardcore, look the words over in Preview,
-  then play. Each run is scored by its longest combo, against your
-  personal best for that game and channel.
+  or type them there as a drill, then play. Each run is scored by its
+  longest combo, against your personal best for that game and channel.
 - **Your own library.** An AI agent you connect builds your library on
   your Mac. A 30-second typing test and a placement test then find the
   level you start at.
-- **Dashboard and Decks.** Your level, today's goals and streak at a
-  glance, every deck in one table, and decks of your own.
-- **Wrong Words.** Every word you missed, the ones you keep missing on top.
+- **Dashboard and Progress.** Your level, today's goals and streak at a
+  glance, and how far you have come with each deck over time.
+- **Decks.** Every deck in one table, decks of your own, and a goal deck to
+  work toward. Smart decks gather the words that need you: due for review,
+  often wrong, easily confused, or marked tough by you.
+- **History and Reported.** Look back at past runs and the words you missed.
   Report a card that looks wrong and follow it in Reported.
-- **Inbox.** Add a word you meet in any app with ⌃⌥A or from the
-  right-click menu, and your agent can turn it into a card.
 - **Lessons.** Ask your agent for lessons (translate, writing, reading,
   new knowledge, dictation) in the LESSONS tab. The app marks choices and
   dictations the moment you submit; your agent marks typed answers and
@@ -64,14 +65,9 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ## Permissions
 
-Speedrun English asks only when a feature needs it:
-
-- **Accessibility**, for the Inbox shortcut, so it can read the text you
-  selected in another app. Each new version may ask for it again, since
-  the app is signed anew with every version; the Inbox shows NEEDS
-  PERMISSION until it is given.
-- **Notifications**, so you know when a lesson or its feedback is ready
-  while the app is in the background.
+Speedrun English asks for one permission, and only when a lesson needs it:
+**Notifications**, so you know when a lesson or its feedback is ready while
+the app is in the background.
 
 ## Updates
 
