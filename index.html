@@ -107,6 +107,22 @@
   .fix dt { font: 700 22px/1.2 "Chakra Petch", sans-serif; color: var(--chute); }
   .fix dd { margin: 8px 0 0; color: var(--soft); max-width: 66ch; }
 
+  .speed, .loop { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 56px); align-items: center; margin-top: clamp(40px, 5vw, 64px); }
+  .speed p, .loop p { margin-top: 10px; color: var(--soft); }
+  .speed ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+  .speed li { display: grid; grid-template-columns: 76px minmax(0, 1fr) 84px; gap: 14px; align-items: center; }
+  .speed li b { font: 700 19px "Chakra Petch", sans-serif; }
+  .speed li i { height: 26px; border-radius: 5px; background: var(--right); }
+  .speed li:nth-child(2) i { background: var(--beam); }
+  .speed li:nth-child(3) i { background: #ffb35c; }
+  .speed li:nth-child(4) i { background: #ff5f57; }
+  .speed li span { color: var(--soft); }
+  .mix { display: flex; gap: 5px; color: #0b081c; }
+  .mix b { min-width: 74px; padding: 14px 12px; border-radius: 5px; background: var(--beam); font: 700 24px/1.1 "Chakra Petch", sans-serif; }
+  .mix b:nth-child(2) { background: var(--chute); min-width: 88px; }
+  .mix b:nth-child(3) { background: var(--right); }
+  .mix span { display: block; margin-top: 6px; font: 500 14px/1.25 "Be Vietnam Pro", sans-serif; }
+
   .ask { background: #0f2f3a; }
   .ask .lead, .ask .steps li span { color: #c9dfe6; }
   .ask .steps li:last-child span { color: #c9dfe6; }
@@ -141,7 +157,7 @@
   footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; }
 
   @media (max-width: 900px) {
-    .hero .wrap, .two, .pair, .pair.flip { grid-template-columns: minmax(0, 1fr); }
+    .hero .wrap, .two, .pair, .pair.flip, .speed, .loop { grid-template-columns: minmax(0, 1fr); }
     .pair.flip > :first-child { order: 0; }
     .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .steps li, .steps li:first-child, .steps li:last-child { border-radius: 8px; }
@@ -199,9 +215,9 @@
       </div>
     </div>
     <dl class="fix">
-      <div><dt>It gets boring, so you stop</dt><dd>Every review is a run of an arcade game, one to three minutes long, with your own record to beat. You come back for the combo, and the reviews get done.</dd></div>
+      <div><dt>It gets boring, so you stop</dt><dd>Every review is a run of a fast arcade game, one to three minutes long, with your own record to beat. You come back for the combo, and the reviews get done.</dd></div>
       <div><dt>You know the word, but cannot write it</dt><dd>You see the meaning and type the whole English word from memory, the same thing you do in an email or a chat.</dd></div>
-      <div><dt>You learn it, then lose it</dt><dd>Spaced repetition brings each word back when you are about to forget it, and keeps testing it on later days.</dd></div>
+      <div><dt>You learn it, then lose it</dt><dd>The app follows every answer you give and, with the FSRS algorithm, suggests each word again when you are about to forget it, until you really know it.</dd></div>
       <div><dt>The list is not about your life</dt><dd>Your AI agent builds the decks and lessons you ask for: the words of your job, your trip, or your next interview.</dd></div>
     </dl>
   </div>
@@ -209,8 +225,8 @@
 
 <section class="band" id="games">
   <div class="wrap">
-    <h2>Two games, one keyboard</h2>
-    <p class="lead">A run of 20 words lasts about one to three minutes. Your score is your longest combo, and the only player you have to beat is you.</p>
+    <h2>Two fast games that train your reflexes</h2>
+    <p class="lead">The clock follows your own typing speed, so there is no time to look a word up. You recall it, type it, and go for the next one. A run of 20 words lasts about one to three minutes, and your score is your longest combo.</p>
     <div class="two">
       <article>
         <picture>
@@ -226,6 +242,21 @@
         <p>An airship drops crates carrying Vietnamese meanings. Type the English word to shoot each one down. Every crate that lands charges the enemy's weapon, and several fall at once.</p>
       </article>
     </div>
+    <div class="speed">
+      <div>
+        <h3>Four difficulties, less and less time to think</h3>
+        <p>Each step up leaves you less time per word. In Hold the Line, crates also fall faster and closer together. Want more pressure? Turn on Hardcore and play with 1, 3, or 5 lives.</p>
+      </div>
+      <div>
+        <ul>
+          <li><b>Easy</b><i style="width:100%"></i><span>3 times</span></li>
+          <li><b>Normal</b><i style="width:67%"></i><span>2 times</span></li>
+          <li><b>Hard</b><i style="width:50%"></i><span>1.5 times</span></li>
+          <li><b>Blitz</b><i style="width:40%"></i><span>1.2 times</span></li>
+        </ul>
+        <p>Your time in Letter Rise, compared with the time the words need at your typing speed.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -239,10 +270,20 @@
       <li><b>Learned</b><span>Typed right three times in a row, with other words in between. Answers with a hint do not count.</span></li>
       <li><b>Mastered</b><span>Still right in three reviews on three different days, the last at least a week after you learned it.</span></li>
     </ol>
+    <div class="loop">
+      <div>
+        <h3>Your words keep coming back until you really know them</h3>
+        <p>The app learns from every answer you type. FSRS, the spaced repetition algorithm that Anki also offers, works out when you are about to forget each word and suggests it again right then. Words you miss return soon, words you know wait longer, and even a mastered word comes due again within 55 days.</p>
+      </div>
+      <div>
+        <div class="mix" role="img" aria-label="A Mixed run: 70% words due for review, 20% words you got wrong, 10% new words"><b style="flex:7">70%<span>about to be forgotten</span></b><b style="flex:2">20%<span>got wrong</span></b><b style="flex:1">10%<span>new</span></b></div>
+        <p>What a Mixed run picks for you, when there are enough words of each kind.</p>
+      </div>
+    </div>
     <div class="points">
       <div>
-        <h3>Reviews schedule themselves</h3>
-        <p>FSRS, the spaced repetition scheduler that Anki also offers, picks the day each word returns. The Dashboard tells you what to play next.</p>
+        <h3>You always know what to play</h3>
+        <p>The Dashboard reads your progress and suggests the next run: reviews first, then new words, the most common ones before the rare.</p>
       </div>
       <div>
         <h3>Weak words find you</h3>

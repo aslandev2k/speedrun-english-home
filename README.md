@@ -47,10 +47,10 @@ they do not come when you have to write them.
 
 | The problem | What Speedrun English does |
 | --- | --- |
-| It gets boring, so you stop | Every review is a run of an arcade game, one to three minutes long, with your own record to beat. You come back for the combo, and the reviews get done. |
+| It gets boring, so you stop | Every review is a run of a fast arcade game, one to three minutes long, with your own record to beat. You come back for the combo, and the reviews get done. |
 | You know the word, but cannot write it | You see the meaning and type the whole English word from memory. No guessing one answer out of four. |
 | You think you know it, but you do not | Wrong is wrong, typos included. A word is Learned after three right answers in a row, with other words in between and no hint. |
-| You learn it, then lose it | [FSRS](https://docs.ankiweb.net/deck-options.html#fsrs), the scheduler that Anki also offers, brings each word back in time. Mastered takes three more reviews on three different days, the last at least a week after you learned it. |
+| You learn it, then lose it | The app follows every answer and, with the FSRS algorithm, [suggests each word again](#your-words-keep-coming-back-until-you-really-know-them) when you are about to forget it, until you really know it. |
 | The list is not about your life | Your AI agent builds the decks and [lessons](#lessons-on-the-topic-you-ask-for) you ask for: the words of your job, your trip, or your next interview. |
 
 There are no coins, ads, leaderboards, or accounts. Your words, answers, and
@@ -70,8 +70,34 @@ time bank runs dry, from its meaning or by ear alone.
   <img src="assets/letter-rise.webp" alt="Letter Rise being played: discuss, attend, and invite are spelled from a grid of sixteen letters">
 </picture>
 
-Both have four difficulties, and a Hardcore option that ends the run when
-your lives run out.
+Both are fast on purpose, to train your reflexes: the clock follows your own
+typing speed, so you recall a word and type it with no time to look it up.
+Four difficulties set the pressure:
+
+| Difficulty | Your time in Letter Rise, compared with the time the words need at your typing speed |
+| --- | --- |
+| Easy | 3 times |
+| Normal | 2 times |
+| Hard | 1.5 times |
+| Blitz | 1.2 times |
+
+In Hold the Line, crates also fall faster and closer together. For more
+pressure, turn on Hardcore and play with 1, 3, or 5 lives.
+
+## Your words keep coming back until you really know them
+
+The app learns from every answer you type.
+[FSRS](https://docs.ankiweb.net/deck-options.html#fsrs), the spaced repetition
+algorithm that Anki also offers, works out when you are about to forget each
+word and suggests it again right then.
+
+- **Words you miss return soon.** Words you know wait longer, and even a
+  mastered word comes due again within 55 days.
+- **A Mixed run picks for you:** 70% words about to be forgotten, 20% words
+  you got wrong, and 10% new ones, when there are enough of each kind.
+- **"Know" has to be proven.** Learned takes three right answers in a row.
+  Mastered takes three more reviews on three different days, the last at
+  least a week after you learned the word.
 
 ## Lessons on the topic you ask for
 
