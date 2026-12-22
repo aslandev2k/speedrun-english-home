@@ -10,6 +10,12 @@
 </p>
 
 <p align="center">
+  <b>English</b>
+  &nbsp;·&nbsp;
+  <a href="README.vi.md">Tiếng Việt</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/aslandev2k/speedrun-english-home/releases/latest"><b>Download for Mac</b></a>
   &nbsp;·&nbsp;
   <a href="https://aslandev2k.github.io/speedrun-english-home/">Website</a>
