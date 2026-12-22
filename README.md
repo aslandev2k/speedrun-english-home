@@ -118,7 +118,8 @@ lessons need your agent.
 **How does it update?** The app checks once a day, the first time you open
 it, then downloads the new version, verifies its signature, and relaunches.
 It never does so during a run, and never touches your words, decks,
-history, or settings. MENU > About (Command-I) checks at once.
+history, or settings. To check at once, open MENU > About (Command-I) and
+choose Check for Updates.
 
 **What permissions does it ask for?** One, and only when a lesson needs it:
 Notifications, so you know when a lesson or its feedback is ready.
