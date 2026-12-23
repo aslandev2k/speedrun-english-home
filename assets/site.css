@@ -19,6 +19,7 @@ p { margin: 0; max-width: 66ch; }
 .soft { color: var(--soft); }
 .lead { font-size: 19px; color: var(--soft); margin-top: 16px; }
 .shot { border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 24px 60px rgba(0, 0, 0, .45); width: 100%; }
+.shot.framed { border: 0; border-radius: 0; } /* the picture has its own border and corners */
 
 header { position: sticky; top: 0; z-index: 2; background: rgba(11, 8, 28, .92); padding: 10px max(5vw, 16px); }
 header .wrap { display: flex; align-items: center; gap: 24px; }
