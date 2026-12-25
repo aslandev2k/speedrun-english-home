@@ -39,9 +39,9 @@ về chủ đề mình cần.
 
 - Máy Mac chip Apple chạy macOS 27 trở lên.
 - Biết đọc tiếng Việt: nghĩa, gợi ý và ghi chú đều bằng tiếng Việt. Các màn
-  hình của app hiện vẫn bằng tiếng Anh.
-- Một AI agent hỗ trợ MCP server. App không kèm sẵn từ nào, agent của bạn sẽ
-  [xây thư viện từ](#lần-mở-đầu-tiên).
+  hình của app có tiếng Anh và tiếng Việt, tùy bạn chọn.
+- Một AI agent hỗ trợ MCP server hoặc chạy được lệnh trên máy Mac của bạn. App
+  không kèm sẵn từ nào, agent của bạn sẽ [xây thư viện từ](#lần-mở-đầu-tiên).
 
 ## App giải quyết vấn đề gì?
 
@@ -186,9 +186,10 @@ câu ví dụ bằng cả hai thứ tiếng.
 
 - Một máy Mac chip Apple, không phải Intel, chạy macOS 27 trở lên. Xem cả hai
   ở menu Apple > About This Mac.
-- Một AI agent kết nối được với MCP server chạy trên máy Mac của bạn. Agent
-  viết từ và bài học cho bạn, nên không có agent thì app trống trơn. Để kiểm
-  tra, hãy tìm chữ "MCP" trong phần cài đặt hoặc trợ giúp của agent.
+- Một AI agent kết nối được với MCP server chạy trên máy Mac của bạn, hoặc
+  chạy được lệnh trên máy. Agent viết từ và bài học cho bạn, nên không có
+  agent thì app trống trơn. Để kiểm tra, hãy tìm chữ "MCP" trong phần cài đặt
+  hoặc trợ giúp của agent.
 - Biết đọc tiếng Việt: nghĩa, gợi ý và ghi chú đều bằng tiếng Việt.
 
 **App có thật sự miễn phí không?** Có. Không cần tài khoản và không bán gì

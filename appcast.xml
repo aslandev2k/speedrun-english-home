@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- newest first -->
     <item>
+      <title>Speedrun English 1.6.0</title>
+      <pubDate>Fri, 25 Dec 2026 06:52:42 +0000</pubDate>
+      <sparkle:version>202612251352</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://aslandev2k.github.io/speedrun-english-home/notes/1.6.0.html</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/aslandev2k/speedrun-english-home/releases/download/v1.6.0/Speedrun-English-1.6.0.dmg" type="application/octet-stream" sparkle:edSignature="763vxima4t/xotyRB4E7ggOSSqfTCgfWsGDUwWLf8jUPIpAU4W2pdtKsbSzBLtYLpV0n0nNP4qlMFTwSRTX+Bw==" length="97773226"/>
+    </item>
+    <item>
       <title>Speedrun English 1.5.1</title>
       <pubDate>Sun, 20 Dec 2026 04:09:59 +0000</pubDate>
       <sparkle:version>202612201109</sparkle:version>

@@ -38,9 +38,10 @@ comes back when you are about to forget it. When you want more than words,
 **Before you download, you need:**
 
 - macOS 27 or later on a Mac with Apple silicon.
-- To read Vietnamese: every meaning, hint, and note is in Vietnamese.
-- An AI agent that supports MCP servers. The app comes with no words, and
-  your agent [builds your library](#your-first-launch).
+- To read Vietnamese: every meaning, hint, and note is in Vietnamese. The
+  app's screens are in English or Vietnamese, as you choose.
+- An AI agent that supports MCP servers or can run commands on your Mac. The
+  app comes with no words, and your agent [builds your library](#your-first-launch).
 
 ## What problem does it solve?
 
@@ -186,9 +187,10 @@ audio, and an example sentence in both languages.
 
 - A Mac with an Apple silicon chip, not Intel, and macOS 27 or later. Both
   are in Apple menu > About This Mac.
-- An AI agent that can connect to MCP servers running on your Mac. It writes
-  your words and lessons, so without one the app stays empty. To check
-  yours, look for "MCP" in its settings or help pages.
+- An AI agent that can connect to MCP servers running on your Mac, or run
+  commands on your Mac. It writes your words and lessons, so without one the
+  app stays empty. To check yours, look for "MCP" in its settings or help
+  pages.
 - To read Vietnamese: every meaning, hint, and note is in Vietnamese.
 
 **Is it really free?** Yes. There is no account and nothing to buy in the
