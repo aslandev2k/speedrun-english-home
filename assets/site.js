@@ -14,7 +14,7 @@
     if (/Macintosh/.test(navigator.userAgent)) {
       for (const link of document.querySelectorAll('[data-download]')) link.href = url;
     }
-    // The file each button downloads, under it. The size is counted as Chrome and GitHub show it
+    // The file each large button downloads, under its label. The size is counted as Chrome and GitHub show it
     // (1 MB = 1,048,576 bytes), with the decimal mark of the page's language.
     const size = Number(file.getAttribute('length')) / 1048576;
     if (!size) return;
