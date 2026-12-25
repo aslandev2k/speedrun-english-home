@@ -14,11 +14,15 @@
     if (/Macintosh/.test(navigator.userAgent)) {
       for (const link of document.querySelectorAll('[data-download]')) link.href = url;
     }
-    const version = item.getElementsByTagName('sparkle:shortVersionString')[0]?.textContent;
-    const size = Math.round(Number(file.getAttribute('length')) / 1e6);
-    // Each language keeps its own sentence in the page.
-    const line = document.querySelector('[data-version]');
-    if (version && size) line.textContent = line.dataset.version.replace('{version}', version).replace('{size}', size);
+    // The file each button downloads, under it. The size is counted as Chrome and GitHub show it
+    // (1 MB = 1,048,576 bytes), with the decimal mark of the page's language.
+    const size = Number(file.getAttribute('length')) / 1048576;
+    if (!size) return;
+    const digits = { minimumFractionDigits: 1, maximumFractionDigits: 1 };
+    const shown = size.toLocaleString(document.documentElement.lang, digits);
+    for (const line of document.querySelectorAll('[data-file]')) {
+      line.textContent = `${url.split('/').pop()} · ${shown} MB`;
+    }
   };
   load().catch(() => {});
 }

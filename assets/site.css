@@ -36,8 +36,10 @@ header .get { min-height: 44px; padding: 8px 16px; font-size: 15px; }
 .hero { background: linear-gradient(180deg, #17103f 0%, #3b2472 46%, #8a4658 82%, var(--night) 100%); padding-top: clamp(32px, 5vw, 64px); }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
 .hero .lead { color: #e4def5; }
-.act { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: 28px; }
-.act a:not(.get) { color: var(--ink); }
+.act { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 22px; margin-top: 28px; }
+.act a:not(.get) { color: var(--ink); line-height: 24px; padding-block: 12px; }
+/* Its line is kept free while the feed is read, so nothing below moves. */
+.file { margin-top: 8px; min-height: 21px; font-size: 14px; line-height: 21px; color: #e4def5; }
 .facts { margin-top: 18px; font-size: 15px; color: #e4def5; }
 
 .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); margin-top: 36px; align-items: start; }
@@ -116,6 +118,7 @@ code { font: 15px ui-monospace, "SF Mono", Menlo, monospace; overflow-wrap: anyw
 
 .end { background: linear-gradient(180deg, var(--night), #3b2472); text-align: center; }
 .end p { margin: 14px auto 28px; }
+.end .file { margin: 8px auto 0; }
 footer { padding: 28px max(5vw, 16px); font-size: 15px; color: var(--soft); background: #0b081c; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 10px 26px; }
 
